@@ -1,5 +1,4 @@
 // NAME : Akbar ali
-// DATE : 24/08/2025
 
 // QUESTION NO-01
 
@@ -170,3 +169,20 @@ var fruits = ['Apple', 'Banana', 'Cherry', 'Date', 'Elderberry']
 console.log(fruits);
 fruits.splice(1,0,'Mango')
 console.log(fruits);
+
+
+
+
+////////////////
+
+
+
+var cleanestCities = ["Cheyenne", "Santa Fe", "Tucson", "Great Falls", "Honolulu"];
+var cityToCheck = prompt("ENTER A CITY NAME")
+for (var i = 0; i <= 4; i++) {
+    if (cityToCheck === cleanestCities[i].toLowerCase) {
+        alert("It's one of the cleanest cities");
+    }else{
+        alert("It's not a list")
+    }
+}
